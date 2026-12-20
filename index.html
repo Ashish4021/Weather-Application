@@ -1,62 +1,106 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Form Validation</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Sahana's_Quiz-Application</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-
-    <div class="container">
-
-        <h2>Create Account</h2>
-
-        <form id="registrationForm">
+    <main>
 
 
-            <div class="form-group">
-                <label for="name">Full Name</label>
-                <input type="text" id="name" placeholder="Enter your full name">
-                <span class="error" id="nameError"></span>
+        <section id="welcome">
+        <div class="quiz-container">
+            <h1>Quiz Master</h1>
+            <p>It's just a quiz to check your IQ.</p>
+            <div class="question-number">
+                Question
+                <span id="current-question">1</span>
+                to
+                <span id="total-question">10</span>
             </div>
 
-          
-            <div class="form-group">
-                <label for="email">Email Address</label>
-                <input type="text" id="email" placeholder="Enter your email">
-                <span class="error" id="emailError"></span>
+            <button type="button" id="start-btn">Start Quiz</button>
+        </div>
+        </section>
+
+
+
+
+
+        <section id="instructions">
+            <div class="second-quiz-container">
+                <h1>Quiz Master</h1>
+                <ol>
+                    <li>You will be asked 10 questions.</li>
+                    <li>10 points is awarded for the correct answer.</li>
+                    <li>Each question has four options. You can choose only one option.</li>
+                    <li>You can review and change answers before the quiz finish.</li>
+                    <li>The result will be declared of the end of the quiz.</li>
+                </ol>
+
+                <input type="text" id="username" placeholder="Enter your username">
+
+                <button type="button" id="continue-btn">Continue</button>
+            </div>
+        </section>
+
+
+
+
+        <section id="quiz">
+            <div class="third-quiz-container">
+            <div class="quiz-header">
+                <h2>General Knowledge Quiz</h2>
+                <p>Question<span id="current-question">1</span>of 5</p>
+                <p>Time Left: <span id="timer">10</span>seconds</p>
             </div>
 
-
-            <div class="form-group">
-                <label for="phone">Phone Number</label>
-                <input type="text" id="phone" placeholder="Enter 10-digit mobile number">
-                <span class="error" id="phoneError"></span>
+            <div class="progress-container">
+                <div id="progress-bar"></div>
             </div>
 
+            
+            <div class="question-container">
 
-            <div class="form-group">
-                <label for="password">Password</label>
-                <input type="password" id="password" placeholder="Enter password">
-                <span class="error" id="passwordError"></span>
+                <h3 id="question"> </h3> 
+                
+                <div class="options" id="options-container"> </div>
+
             </div>
 
+            <div class="quiz-navigation">
+                <button id="previous-btn">Previous</button>
 
-            <div class="form-group">
-                <label for="confirmPassword">Confirm Password</label>
-                <input type="password" id="confirmPassword" placeholder="Re-enter password">
-                <span class="error" id="confirmPasswordError"></span>
+                <button id="next-btn" id="next-btn" disabled>Next</button>
             </div>
+            </div>
+        </section>
 
-            <button type="submit">Register</button>
 
-            <p id="successMessage"></p>
 
-        </form>
 
-    </div>
 
-    <script src="script.js"></script>
+        <section id="result">
+            <div class="fourth-quiz-container">
+            <h2>Quiz Completed</h2>
+            <p>Your Final Score:</p>
+            <h1 id="final-score">0 / 10</h1>
+
+            <p id="result-message">
+                Good Job! Keep learning.
+            </p>
+            <button id="restart-btn">Restart Quiz</button>
+            </div>
+        </section>
+    </main>
+
+
+    <script src="js/questions.js"></script>
+    <script src="js/script.js"></script>
 </body>
+
 </html>
