@@ -4,103 +4,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sahana's_Quiz-Application</title>
-    <link rel="stylesheet" href="css/style.css">
+    <title>Weather_Checking</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+    <header>
+        <h1 id="name">Weather App</h1>
+
+        <section id="search-section">
+            <input type="text" id="city-input" placeholder="Enter your city name">
+            <button type="button" id="search-btn">Search</button>
+        </section>
+    </header>
+
     <main>
+        <div id="weather-container">
 
+            <h2 id="city-name">New Delhi</h2>
+            <div id="weather-icon">🌤️</div>
+            <h1 id="temperature">28°C</h1>
+            <p id="condition">cloudy</p>
+            <p id="feels-like">Feels Like: 30°C</p>
 
-        <section id="welcome">
-        <div class="quiz-container">
-            <h1>Quiz Master</h1>
-            <p>It's just a quiz to check your IQ.</p>
-            <div class="question-number">
-                Question
-                <span id="current-question">1</span>
-                to
-                <span id="total-question">10</span>
-            </div>
+            <section id="weather-details">
 
-            <button type="button" id="start-btn">Start Quiz</button>
+                <div class="detail-card">
+                    <h3>Humidity</h3>
+                    <p id="humidity">65%</p>
+                </div>
+
+                <div class="detail-card">
+                    <h3>Wind Speed</h3>
+                    <p id="wind-speed">12 km/h</p>
+                </div>
+
+            </section>
         </div>
-        </section>
-
-
-
-
-
-        <section id="instructions">
-            <div class="second-quiz-container">
-                <h1>Quiz Master</h1>
-                <ol>
-                    <li>You will be asked 10 questions.</li>
-                    <li>10 points is awarded for the correct answer.</li>
-                    <li>Each question has four options. You can choose only one option.</li>
-                    <li>You can review and change answers before the quiz finish.</li>
-                    <li>The result will be declared of the end of the quiz.</li>
-                </ol>
-
-                <input type="text" id="username" placeholder="Enter your username">
-
-                <button type="button" id="continue-btn">Continue</button>
-            </div>
-        </section>
-
-
-
-
-        <section id="quiz">
-            <div class="third-quiz-container">
-            <div class="quiz-header">
-                <h2>General Knowledge Quiz</h2>
-                <p>Question<span id="current-question">1</span>of 5</p>
-                <p>Time Left: <span id="timer">10</span>seconds</p>
-            </div>
-
-            <div class="progress-container">
-                <div id="progress-bar"></div>
-            </div>
-
-            
-            <div class="question-container">
-
-                <h3 id="question"> </h3> 
-                
-                <div class="options" id="options-container"> </div>
-
-            </div>
-
-            <div class="quiz-navigation">
-                <button id="previous-btn">Previous</button>
-
-                <button id="next-btn" id="next-btn" disabled>Next</button>
-            </div>
-            </div>
-        </section>
-
-
-
-
-
-        <section id="result">
-            <div class="fourth-quiz-container">
-            <h2>Quiz Completed</h2>
-            <p>Your Final Score:</p>
-            <h1 id="final-score">0 / 10</h1>
-
-            <p id="result-message">
-                Good Job! Keep learning.
-            </p>
-            <button id="restart-btn">Restart Quiz</button>
-            </div>
-        </section>
     </main>
 
 
-    <script src="js/questions.js"></script>
-    <script src="js/script.js"></script>
+    <script src="script.js"></script>
 </body>
 
 </html>
